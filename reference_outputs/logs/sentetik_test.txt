@@ -1,0 +1,12 @@
+
+== vic (n=7789) taşıyıcı örneklem ua, 100 tekrar, gürültü SD 1 + PSU etkisi SD 0,15 + yaş etkisi
+  doğrusal                             p<0,05 oranı 0.03  sınıflar: DOĞRUSAL 97, MONOTON EĞRİSEL 3
+  ters U                               p<0,05 oranı 1.00  sınıflar: TERS U 95, MONOTON EĞRİSEL 4, EŞİK/PLATO (üst kol) 1
+  eşik (alt kolda yükselip düzleşen)   p<0,05 oranı 1.00  sınıflar: EŞİK/PLATO (alt kol) 97, TERS U 2, MONOTON EĞRİSEL 1
+  sıfır                                p<0,05 oranı 0.06  sınıflar: DOĞRUSAL 94, MONOTON EĞRİSEL 4, EŞİK/PLATO (alt kol) 1, EŞİK/PLATO (üst kol) 1
+
+== b12 (n=7735) taşıyıcı örneklem hb, 100 tekrar, gürültü SD 1 + PSU etkisi SD 0,15 + yaş etkisi
+  doğrusal                             p<0,05 oranı 0.04  sınıflar: DOĞRUSAL 96, MONOTON EĞRİSEL 3, EŞİK/PLATO (alt kol) 1
+  ters U                               p<0,05 oranı 1.00  sınıflar: TERS U 100
+  eşik (alt kolda yükselip düzleşen)   p<0,05 oranı 1.00  sınıflar: EŞİK/PLATO (alt kol) 94, MONOTON EĞRİSEL 3, TERS U 3
+  sıfır                                p<0,05 oranı 0.08  sınıflar: DOĞRUSAL 92, MONOTON EĞRİSEL 6, EŞİK/PLATO (alt kol) 2

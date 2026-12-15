@@ -1,0 +1,54 @@
+Ön kayıt SHA-256 eşleşti: 84c495b0ca64fa288fad15a528313946e65923293196a66c092fcd22eac58780
+Retinol -> hemoglobin. L = f(P25)-f(P5), U = f(P95)-f(P75), g/dL, %95 GA. Küçülme = 1 - L/L_M0 (aynı örneklem)
+K 2003-2006  M1   hepsi  n= 7783 p=1.7e-06  L +0.439 (+0.295/+0.583)  U -0.035 (-0.109/+0.039)  küçülme %+8  P5-P25 35.3-47.8  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  TAK1 hepsi  n= 7777 p=1.7e-06  L +0.440 (+0.295/+0.585)  U -0.033 (-0.107/+0.041)  küçülme %+8  P5-P25 35.3-47.8  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  TAK2 hepsi  n= 7686 p=1.7e-06  L +0.445 (+0.297/+0.592)  U -0.031 (-0.103/+0.042)  küçülme %+7  P5-P25 35.3-47.8  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  TAK0 hepsi  n= 3864 p=1.4e-04  L +0.411 (+0.197/+0.625)  U -0.004 (-0.097/+0.090)  küçülme %+8  P5-P25 33.6-45.3  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  M1   erkek  n= 3997 p=3.9e-03  L +0.260 (+0.084/+0.436)  U -0.036 (-0.147/+0.076)  küçülme %+22  P5-P25 38.8-51.5  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  M1   kadın  n= 3786 p=7.6e-06  L +0.402 (+0.191/+0.614)  U -0.015 (-0.098/+0.069)  küçülme %+5  P5-P25 33.2-44.6  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  M1   20-49  n= 3972 p=1.1e-03  L +0.432 (+0.239/+0.625)  U +0.046 (-0.045/+0.138)  küçülme %+4  P5-P25 33.9-45.2  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+K 2003-2006  M1   50+    n= 3811 p=4.7e-03  L +0.246 (+0.017/+0.475)  U -0.097 (-0.197/+0.003)  küçülme %+24  P5-P25 38.1-51.6  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+T 2017-2018  M1   hepsi  n= 4156 p=8.6e-03  L +0.318 (+0.103/+0.534)  U -0.065 (-0.209/+0.080)  küçülme %+13  P5-P25 31.7-41.9  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+T 2017-2018  TAK1 hepsi  n= 4155 p=7.9e-03  L +0.322 (+0.106/+0.538)  U -0.060 (-0.208/+0.088)  küçülme %+12  P5-P25 31.7-41.8  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+T 2017-2018  TAK2 hepsi  n= 4089 p=8.9e-03  L +0.321 (+0.102/+0.540)  U -0.060 (-0.210/+0.090)  küçülme %+13  P5-P25 31.7-41.8  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+T 2017-2018  TAK0 hepsi  n= 1801 p=5.0e-02  L +0.328 (+0.131/+0.525)  U -0.036 (-0.289/+0.217)  küçülme %+5  P5-P25 30.0-39.7  DOĞRUSAL -> ZAYIFLADI
+T 2017-2018  M1   erkek  n= 2029 p=1.4e-02  L +0.185 (-0.096/+0.466)  U -0.163 (-0.329/+0.003)  küçülme %+20  P5-P25 34.5-45.6  MONOTON EĞRİSEL -> AÇIKLANDI
+T 2017-2018  M1   kadın  n= 2127 p=2.0e-02  L +0.363 (+0.159/+0.567)  U +0.055 (-0.151/+0.262)  küçülme %+8  P5-P25 30.5-39.6  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+T 2017-2018  M1   20-49  n= 1861 p=8.4e-05  L +0.301 (+0.049/+0.553)  U +0.096 (+0.006/+0.187)  küçülme %+6  P5-P25 30.5-39.4  MONOTON EĞRİSEL -> ZAYIFLADI
+T 2017-2018  M1   50+    n= 2295 p=7.4e-02  L +0.206 (-0.021/+0.434)  U -0.246 (-0.511/+0.019)  küçülme %+30  P5-P25 33.5-45.0  DOĞRUSAL -> AÇIKLANDI
+B 1999-2002  M1   hepsi  n= 7109 p=1.3e-06  L +0.356 (+0.262/+0.450)  U -0.030 (-0.125/+0.065)  küçülme %+5  P5-P25 34.8-47.7  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  TAK1 hepsi  n= 7103 p=1.5e-06  L +0.369 (+0.274/+0.463)  U -0.021 (-0.116/+0.074)  küçülme %+1  P5-P25 34.8-47.7  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  TAK2 hepsi  n= 7013 p=2.4e-06  L +0.354 (+0.256/+0.453)  U -0.030 (-0.127/+0.068)  küçülme %+4  P5-P25 34.8-47.7  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  TAK0 hepsi  n= 3632 p=1.4e-06  L +0.321 (+0.190/+0.452)  U -0.054 (-0.152/+0.044)  küçülme %+6  P5-P25 32.5-45.1  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  M1   erkek  n= 3605 p=2.3e-02  L +0.143 (+0.032/+0.255)  U +0.009 (-0.113/+0.131)  küçülme %+20  P5-P25 39.2-51.3  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  M1   kadın  n= 3504 p=1.0e-05  L +0.356 (+0.229/+0.483)  U -0.038 (-0.161/+0.084)  küçülme %+2  P5-P25 32.6-43.8  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  M1   20-49  n= 3723 p=3.5e-05  L +0.414 (+0.295/+0.533)  U +0.041 (-0.055/+0.137)  küçülme %+2  P5-P25 33.5-44.9  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+B 1999-2002  M1   50+    n= 3386 p=3.9e-02  L +0.108 (-0.049/+0.266)  U -0.079 (-0.214/+0.056)  küçülme %+34  P5-P25 38.0-51.4  MONOTON EĞRİSEL -> AÇIKLANDI
+D3 1988-1994 M0   hepsi  n=13478 p=9.7e-09  L +0.390 (+0.297/+0.484)  U +0.044 (-0.017/+0.105)  küçülme %+0  P5-P25 34.0-46.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 M1   hepsi  n=13478 p=3.0e-08  L +0.379 (+0.283/+0.475)  U +0.044 (-0.017/+0.106)  küçülme %+3  P5-P25 34.0-46.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 S1   hepsi  n= 8861 p=3.8e-06  L +0.346 (+0.239/+0.453)  U +0.038 (-0.024/+0.099)  küçülme %+0  P5-P25 35.0-47.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 TAK1 hepsi  n=13471 p=3.0e-08  L +0.381 (+0.286/+0.477)  U +0.050 (-0.012/+0.111)  küçülme %+2  P5-P25 34.0-46.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 M2   hepsi  n=13038 p=2.3e-06  L +0.268 (+0.170/+0.366)  U +0.006 (-0.055/+0.067)  küçülme %+31  P5-P25 34.0-46.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 M1   erkek  n= 6490 p=1.1e-03  L +0.238 (+0.135/+0.341)  U +0.045 (-0.037/+0.128)  küçülme %+7  P5-P25 39.0-50.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 M1   kadın  n= 6988 p=1.8e-05  L +0.370 (+0.211/+0.530)  U +0.047 (-0.016/+0.109)  küçülme %+2  P5-P25 32.0-43.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 M1   20-49  n= 7709 p=8.5e-07  L +0.417 (+0.286/+0.548)  U +0.060 (-0.009/+0.129)  küçülme %+0  P5-P25 33.0-44.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+D3 1988-1994 M1   50+    n= 5769 p=2.6e-02  L +0.252 (+0.112/+0.392)  U +0.055 (-0.024/+0.135)  küçülme %+13  P5-P25 37.0-51.0  EŞİK/PLATO (alt kol) -> EŞİK KALIR
+
+Heterojenlik (alt kol farkı, tam örneklemin P5-P25'i):
+K 2003-2006  kadın − erkek  fark +0.056 (-0.209/+0.320)  p=0.670
+K 2003-2006  50+ − 20-49    fark -0.151 (-0.499/+0.197)  p=0.382
+T 2017-2018  kadın − erkek  fark +0.154 (-0.198/+0.507)  p=0.366
+T 2017-2018  50+ − 20-49    fark -0.055 (-0.318/+0.209)  p=0.664
+B 1999-2002  kadın − erkek  fark +0.242 (+0.117/+0.366)  p=0.000
+B 1999-2002  50+ − 20-49    fark -0.380 (-0.574/-0.186)  p=0.000
+D3 1988-1994 kadın − erkek  fark +0.001 (-0.223/+0.224)  p=0.994
+D3 1988-1994 50+ − 20-49    fark -0.169 (-0.404/+0.065)  p=0.153
+
+(a) Takviye, birincil (TAK1, K ve T): TAKVİYEYLE AÇIKLANMIYOR  [K: EŞİK KALIR, T: EŞİK KALIR; B: EŞİK KALIR]
+    TAK2: K EŞİK KALIR, T EŞİK KALIR, B EŞİK KALIR; TAK0: K EŞİK KALIR, T ZAYIFLADI, B EŞİK KALIR
+(b) Alt gruplar (M1, K ve B): BELİRSİZ  {'erkek': ('EŞİK KALIR', 'EŞİK KALIR'), 'kadın': ('EŞİK KALIR', 'EŞİK KALIR'), '20-49': ('EŞİK KALIR', 'EŞİK KALIR'), '50+': ('EŞİK KALIR', 'AÇIKLANDI')}
+    Heterojenlik kadın − erkek: anlamlı fark yok (K p=0.670, fark +0.056; B p=0.000, fark +0.242)
+    Heterojenlik 50+ − 20-49: anlamlı fark yok (K p=0.382, fark -0.151; B p=0.000, fark -0.380)
+(c) NHANES III (M1-III): EŞİK KALIR -> dördüncü bağımsız sette doğrulandı
+
+Genel: yayın adayı olarak KALIYOR

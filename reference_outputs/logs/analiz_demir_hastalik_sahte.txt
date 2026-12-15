@@ -1,0 +1,6 @@
+A: retinolün etkisi yok; demir, albümin ve hastalık hemoglobini güçlü etkiliyor
+   ortalama L: M1 +0.208, TAM +0.005 (SS 0.038), R +0.010 (SS 0.090); kararlar {'AÇIKLANIYOR': 27, 'KISMEN': 3}
+B: gerçek alt uç etkisi +0,30 g/dL; demir ve hastalık etkisiz
+   ortalama L: M1 +0.184, TAM +0.186 (SS 0.031), R +0.191 (SS 0.079); kararlar {'KALIYOR': 30}
+C: ikisi birden
+   ortalama L: M1 +0.406, TAM +0.194 (SS 0.033), R +0.239 (SS 0.090); kararlar {'KISMEN': 21, 'KALIYOR': 9}

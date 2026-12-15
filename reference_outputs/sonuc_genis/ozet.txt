@@ -1,0 +1,216 @@
+Yönlü çift: 3663; taranan: 3518; yetersiz örneklem: 90; hata: 55
+Keşif n ortancası 16810, tekrar n ortancası 19199
+
+KEŞİF SINIFLARI (gerçek veri / sıfır kalibrasyonu)
+  DOĞRUSAL                  2650 /  3518
+  EŞİK/PLATO (alt kol)       190 /     0
+  EŞİK/PLATO (üst kol)       141 /     0
+  MONOTON EĞRİSEL            428 /     0
+  TERS U                      57 /     0
+  U                           52 /     0
+  ADAY                       437 /     0
+  Sıfır kalibrasyonuna göre adayların tahmini yanlış pozitif payı: 0.0%
+
+TEKRAR KARARLARI: TEKRARLANMADI 211, TEKRARLANDI 192, KISMEN 31, SINANAMADI 3
+Yöntem kayması şüphesi (TEKRARLANDI/KISMEN içinde): 34
+
+POZİTİF KONTROLLER
+  b12->mma: beklenen EŞİK/PLATO (alt kol), negatif; keşif MONOTON EĞRİSEL (q=5.9e-09, L=-0.234, U=-0.0647, sapma 0.25 SD), tekrar: aday değil
+  folat->hsis: beklenen EŞİK/PLATO (alt kol), negatif; keşif EŞİK/PLATO (alt kol) (q=1.6e-05, L=-0.147, U=-0.0206, sapma 0.24 SD), tekrar: TEKRARLANDI
+  vitd->pth: beklenen EŞİK/PLATO (alt kol), negatif; keşif DOĞRUSAL (q=0.055, L=-0.204, U=-0.112, sapma 0.23 SD), tekrar: aday değil
+  vic->urik: beklenen TERS U; keşif DOĞRUSAL (q=0.058, L=+0.172, U=-0.114, sapma 0.17 SD), tekrar: aday değil
+  retinol->hb: beklenen EŞİK/PLATO (alt kol), pozitif; keşif EŞİK/PLATO (alt kol) (q=0.001, L=+0.417, U=-0.00487, sapma 0.21 SD), tekrar: TEKRARLANDI
+
+TEKRARLANAN ÇİFTLER (kiriş sapmasına göre)
+  demir->rdw: EŞİK/PLATO (alt kol), sapma 0.65 SD, c=48, tekrar b1 -0.00555 üst -0.000235 (Holm p 6.6e-29), döngü 5/5
+  atok->gtok: TERS U, sapma 0.60 SD, c=7.07, tekrar b1 +0.308 üst -0.562 (Holm p 1.6e-12), döngü 3/3
+  gtok->atok: U, sapma 0.56 SD, c=5.44, tekrar b1 -0.199 üst +0.241 (Holm p 4.8e-18), döngü 3/3
+  glukoz->hba1c: EŞİK/PLATO (üst kol), sapma 0.55 SD, c=4.67, tekrar b1 +0.0847 üst +0.549 (Holm p 6.6e-45), döngü 5/5
+  gtok->tg: EŞİK/PLATO (üst kol), sapma 0.52 SD, c=5.58, tekrar b1 +0.155 üst +0.909 (Holm p 2.9e-18), döngü 3/3
+  gtok->tkol: EŞİK/PLATO (üst kol), sapma 0.43 SD, c=5.21, tekrar b1 +9.55 üst +33.8 (Holm p 2.8e-08), döngü 3/3
+  egfr->acr: U, sapma 0.43 SD, c=71.2, tekrar b1 -0.0229 üst +0.00827 (Holm p 1.2e-18), döngü 5/5
+  atok->lutein: EŞİK/PLATO (alt kol), sapma 0.42 SD, c=7.19, tekrar b1 +0.848 üst +0.255 (Holm p 5.1e-12), döngü 3/3
+  atok->kripto: EŞİK/PLATO (alt kol), sapma 0.41 SD, c=7.25, tekrar b1 +0.856 üst +0.103 (Holm p 5.7e-11), döngü 3/3
+  manganez->rdw: EŞİK/PLATO (üst kol), sapma 0.39 SD, c=2.37, tekrar b1 +0.00312 üst +0.17 (Holm p 5.3e-09), döngü 2/2
+  demir->manganez: EŞİK/PLATO (alt kol), sapma 0.38 SD, c=64, tekrar b1 -0.00595 üst -0.000115 (Holm p 3.3e-05), döngü 2/2
+  demir->mchc: EŞİK/PLATO (alt kol), sapma 0.34 SD, c=45, tekrar b1 +0.043 üst +0.00202 (Holm p 1.4e-20), döngü 5/5
+  ggt->bmi: EŞİK/PLATO (alt kol), sapma 0.33 SD, c=3.33, tekrar b1 +4.98 üst -0.17 (Holm p 5.4e-24), döngü 5/5
+  hba1c->tkol: TERS U, sapma 0.32 SD, c=1.69, tekrar b1 +83 üst -25.6 (Holm p 2.4e-10), döngü 5/5
+  atok->likopen: EŞİK/PLATO (alt kol), sapma 0.31 SD, c=7.47, tekrar b1 +11.9 üst -3.5 (Holm p 1.7e-11), döngü 3/3
+  kripto->likopen: EŞİK/PLATO (alt kol), sapma 0.31 SD, c=1.94, tekrar b1 +8.06 üst +2.17 (Holm p 1.0e-09), döngü 3/3
+  skb->bmi: EŞİK/PLATO (alt kol), sapma 0.31 SD, c=127, tekrar b1 +0.163 üst -0.00167 (Holm p 1.1e-19), döngü 5/5
+  acr->egfr: TERS U, sapma 0.31 SD, c=2, tekrar b1 +7.42 üst -1.83 (Holm p 1.8e-21), döngü 5/5
+  egfr->hb: TERS U, sapma 0.31 SD, c=67.4, tekrar b1 +0.0332 üst -0.00643 (Holm p 5.7e-21), döngü 5/5
+  demir->trombosit: EŞİK/PLATO (alt kol), sapma 0.30 SD, c=54, tekrar b1 -1.15 üst -0.0625 (Holm p 8.8e-10), döngü 5/5
+  hb->manganez: U, sapma 0.29 SD, c=13.2, tekrar b1 -0.0804 üst +0.0432 (Holm p 2.2e-08), döngü 2/2
+  egfr->eritrosit: TERS U, sapma 0.28 SD, c=63.9, tekrar b1 +0.0119 üst -0.0012 (Holm p 1.7e-16), döngü 5/5
+  folat->gtok: EŞİK/PLATO (üst kol), sapma 0.28 SD, c=2.37, tekrar b1 -0.0772 üst -0.427 (Holm p 5.1e-06), döngü 3/3
+  atok->bkar: EŞİK/PLATO (alt kol), sapma 0.28 SD, c=7.32, tekrar b1 +0.938 üst +0.318 (Holm p 3.7e-04), döngü 3/3
+  hba1c->trombosit: TERS U, sapma 0.27 SD, c=1.76, tekrar b1 +128 üst -16.1 (Holm p 1.7e-13), döngü 5/5
+  manganez->mch: EŞİK/PLATO (üst kol), sapma 0.26 SD, c=2.37, tekrar b1 -0.0091 üst -3.47 (Holm p 1.1e-04), döngü 2/2
+  hba1c->bkar: TERS U, sapma 0.25 SD, c=1.63, tekrar b1 +2.25 üst -0.702 (Holm p 4.6e-05), döngü 3/3
+  manganez->hb: TERS U, sapma 0.25 SD, c=2.26, tekrar b1 +0.993 üst -0.946 (Holm p 1.0e-09), döngü 2/2
+  hba1c->kripto: TERS U, sapma 0.25 SD, c=1.67, tekrar b1 +0.962 üst -0.407 (Holm p 1.0e-04), döngü 3/3
+  bmi->tkol: TERS U, sapma 0.24 SD, c=27.1, tekrar b1 +1.82 üst -0.592 (Holm p 8.3e-15), döngü 5/5
+  folat->hsis: EŞİK/PLATO (alt kol), sapma 0.24 SD, c=2.79, tekrar b1 -0.247 üst -0.0321 (Holm p 4.0e-06), döngü 2/2 (önceden görüldü)
+  manganez->mcv: EŞİK/PLATO (üst kol), sapma 0.24 SD, c=2.35, tekrar b1 -0.425 üst -7.25 (Holm p 7.3e-04), döngü 2/2
+  hba1c->mchc: EŞİK/PLATO (alt kol), sapma 0.23 SD, c=1.77, tekrar b1 -2.68 üst +0.466 (Holm p 2.3e-23), döngü 5/5
+  demir->selenyum: EŞİK/PLATO (alt kol), sapma 0.23 SD, c=44, tekrar b1 +0.00322 üst +0.000299 (Holm p 1.2e-03), döngü 2/2
+  hba1c->rdw: EŞİK/PLATO (alt kol), sapma 0.23 SD, c=1.84, tekrar b1 +0.145 üst -0.0668 (Holm p 5.0e-15), döngü 5/5
+  bmi->retinol: TERS U, sapma 0.22 SD, c=26.1, tekrar b1 +0.431 üst -0.287 (Holm p 2.7e-04), döngü 3/3
+  bmi->acr: U, sapma 0.22 SD, c=26.4, tekrar b1 -0.0356 üst +0.0219 (Holm p 1.0e-13), döngü 5/5
+  alt->vic: EŞİK/PLATO (alt kol), sapma 0.22 SD, c=2.83, tekrar b1 +0.294 üst +0.0258 (Holm p 8.9e-03), döngü 2/2
+  glukoz->sodyum: EŞİK/PLATO (üst kol), sapma 0.22 SD, c=4.84, tekrar b1 +0.418 üst -3.34 (Holm p 1.3e-11), döngü 5/5
+  hba1c->acr: EŞİK/PLATO (üst kol), sapma 0.22 SD, c=1.7, tekrar b1 -0.403 üst +2.32 (Holm p 1.8e-16), döngü 5/5
+  glukoz->klorur: EŞİK/PLATO (üst kol), sapma 0.22 SD, c=4.67, tekrar b1 +0.65 üst -3.13 (Holm p 9.1e-12), döngü 5/5
+  b12->gtok: EŞİK/PLATO (üst kol), sapma 0.22 SD, c=5.89, tekrar b1 -0.00407 üst -0.394 (Holm p 2.8e-04), döngü 2/2
+  folat->kripto: EŞİK/PLATO (alt kol), sapma 0.21 SD, c=2.67, tekrar b1 +0.331 üst -0.00888 (Holm p 2.1e-05), döngü 3/3
+  acr->albumin: TERS U, sapma 0.21 SD, c=2.53, tekrar b1 +0.0638 üst -0.0367 (Holm p 1.5e-17), döngü 5/5
+  retinol->hb: EŞİK/PLATO (alt kol), sapma 0.21 SD, c=48.5, tekrar b1 +0.0365 üst +0.00472 (Holm p 3.6e-07), döngü 3/3 (önceden görüldü)
+  demir->albumin: EŞİK/PLATO (alt kol), sapma 0.21 SD, c=87, tekrar b1 +0.00287 üst -3.26e-05 (Holm p 2.1e-18), döngü 5/5
+  retinol->rdw: EŞİK/PLATO (alt kol), sapma 0.20 SD, c=41.2, tekrar b1 -0.00357 üst -0.000314 (Holm p 1.9e-04), döngü 3/3
+  hdl->atok: U, sapma 0.20 SD, c=49, tekrar b1 -0.00427 üst +0.002 (Holm p 6.2e-06), döngü 3/3
+  folat->vitd: EŞİK/PLATO (üst kol), sapma 0.20 SD, c=3.09, tekrar b1 +7.8 üst +24.1 (Holm p 5.3e-09), döngü 3/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  alt->gtok: U, sapma 0.20 SD, c=3, tekrar b1 -0.173 üst +0.0512 (Holm p 4.6e-04), döngü 3/3
+  glukoz->acr: EŞİK/PLATO (üst kol), sapma 0.20 SD, c=4.54, tekrar b1 -0.261 üst +1.17 (Holm p 1.4e-13), döngü 5/5
+  klorur->glukoz: EŞİK/PLATO (alt kol), sapma 0.20 SD, c=101, tekrar b1 -0.0281 üst -0.00571 (Holm p 9.4e-06), döngü 5/5
+  retinol->lutein: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=61.7, tekrar b1 +0.0081 üst +0.00257 (Holm p 2.8e-02), döngü 3/3
+  alt->folat: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=3, tekrar b1 +0.306 üst +0.02 (Holm p 2.1e-09), döngü 5/5
+  hdl->alt: U, sapma 0.19 SD, c=48, tekrar b1 -0.00784 üst +0.0024 (Holm p 1.3e-11), döngü 5/5
+  demir->retinol: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=92, tekrar b1 +0.126 üst +0.0442 (Holm p 1.3e-02), döngü 3/3
+  vitd->hsis: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=55.7, tekrar b1 -0.00422 üst +1.02e-05 (Holm p 3.9e-05), döngü 2/2
+  hba1c->demir: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=1.77, tekrar b1 -76.5 üst +5.88 (Holm p 1.3e-12), döngü 5/5
+  egfr->potasyum: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=63.9, tekrar b1 -0.00734 üst -0.000467 (Holm p 4.8e-08), döngü 5/5
+  hba1c->efolat: U, sapma 0.19 SD, c=1.69, tekrar b1 -328 üst +85.3 (Holm p 1.1e-07), döngü 5/5
+  demir->monosit: EŞİK/PLATO (alt kol), sapma 0.19 SD, c=63, tekrar b1 -0.00287 üst -0.000214 (Holm p 3.2e-08), döngü 5/5
+  glukoz->notrofil: U, sapma 0.19 SD, c=4.52, tekrar b1 -0.208 üst +0.181 (Holm p 1.9e-05), döngü 5/5
+  hba1c->monosit: EŞİK/PLATO (alt kol), sapma 0.18 SD, c=1.79, tekrar b1 +0.455 üst -0.0262 (Holm p 5.6e-10), döngü 5/5
+  crp->tkol: TERS U, sapma 0.18 SD, c=1.79, tekrar b1 +3.83 üst -5.95 (Holm p 1.3e-04), döngü 4/4
+  glukoz->lokosit: U, sapma 0.18 SD, c=4.55, tekrar b1 -0.164 üst +0.123 (Holm p 2.6e-06), döngü 5/5
+  demir->kalsiyum: EŞİK/PLATO (alt kol), sapma 0.18 SD, c=79, tekrar b1 +0.00237 üst +0.000396 (Holm p 2.0e-06), döngü 5/5
+  hdl->ast: U, sapma 0.18 SD, c=46, tekrar b1 -0.00372 üst +0.00323 (Holm p 1.1e-09), döngü 5/5
+  hsis->kalsiyum: EŞİK/PLATO (alt kol), sapma 0.18 SD, c=2.13, tekrar b1 +0.316 üst +0.0685 (Holm p 1.6e-02), döngü 2/2 [YÖNTEM KAYMASI ŞÜPHESİ]
+  bkar->gtok: EŞİK/PLATO (üst kol), sapma 0.17 SD, c=1.99, tekrar b1 -0.00199 üst -0.239 (Holm p 2.5e-07), döngü 3/3
+  alp->glukoz: EŞİK/PLATO (üst kol), sapma 0.17 SD, c=4.37, tekrar b1 +0.0104 üst +0.139 (Holm p 9.4e-03), döngü 5/5
+  skb->acr: EŞİK/PLATO (üst kol), sapma 0.17 SD, c=127, tekrar b1 +0.0022 üst +0.0194 (Holm p 3.3e-12), döngü 5/5
+  retinol->vitd: EŞİK/PLATO (alt kol), sapma 0.17 SD, c=80.8, tekrar b1 +0.362 üst -0.133 (Holm p 1.6e-04), döngü 3/3
+  glukoz->tkol: TERS U, sapma 0.17 SD, c=4.5, tekrar b1 +25.2 üst -13.6 (Holm p 8.2e-05), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  trombosit->tkol: EŞİK/PLATO (alt kol), sapma 0.16 SD, c=270, tekrar b1 +0.117 üst +0.0221 (Holm p 6.4e-03), döngü 5/5
+  crp->klorur: EŞİK/PLATO (üst kol), sapma 0.16 SD, c=1.79, tekrar b1 -0.149 üst -0.797 (Holm p 5.3e-04), döngü 4/4
+  hsis->eritrosit: TERS U, sapma 0.16 SD, c=2.23, tekrar b1 +0.139 üst -0.224 (Holm p 6.5e-04), döngü 2/2
+  egfr->rdw: U, sapma 0.16 SD, c=78, tekrar b1 -0.000653 üst +0.000221 (Holm p 2.7e-07), döngü 5/5
+  ast->glukoz: U, sapma 0.16 SD, c=3.26, tekrar b1 -0.0453 üst +0.0894 (Holm p 7.2e-05), döngü 5/5
+  alp->hba1c: EŞİK/PLATO (üst kol), sapma 0.16 SD, c=4.25, tekrar b1 +0.00633 üst +0.0743 (Holm p 1.4e-03), döngü 5/5
+  ast->folat: EŞİK/PLATO (alt kol), sapma 0.16 SD, c=3.26, tekrar b1 +0.427 üst -0.0375 (Holm p 1.7e-12), döngü 5/5
+  egfr->albumin: TERS U, sapma 0.16 SD, c=67.4, tekrar b1 +0.00285 üst -0.00119 (Holm p 1.4e-05), döngü 5/5
+  dkb->bmi: EŞİK/PLATO (üst kol), sapma 0.16 SD, c=64, tekrar b1 -0.0132 üst +0.103 (Holm p 2.0e-04), döngü 5/5
+  hdl->ggt: U, sapma 0.16 SD, c=49, tekrar b1 -0.00513 üst +0.00328 (Holm p 3.2e-04), döngü 5/5
+  kadmiyum->hb: EŞİK/PLATO (üst kol), sapma 0.16 SD, c=-0.4, tekrar b1 -0.0918 üst +0.577 (Holm p 7.0e-13), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  ggt->kalsiyum: EŞİK/PLATO (alt kol), sapma 0.16 SD, c=3.4, tekrar b1 +0.119 üst -0.000783 (Holm p 5.8e-09), döngü 5/5
+  trombosit->rdw: U, sapma 0.16 SD, c=261, tekrar b1 -7.66e-05 üst +0.000283 (Holm p 4.0e-09), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  glukoz->potasyum: EŞİK/PLATO (alt kol), sapma 0.16 SD, c=4.48, tekrar b1 +0.366 üst -0.00816 (Holm p 5.1e-06), döngü 5/5
+  ggt->eritrosit: TERS U, sapma 0.16 SD, c=3.22, tekrar b1 +0.151 üst -0.0342 (Holm p 2.2e-13), döngü 5/5
+  dkb->acr: EŞİK/PLATO (üst kol), sapma 0.16 SD, c=69.3, tekrar b1 -0.00333 üst +0.0195 (Holm p 5.4e-11), döngü 5/5
+  atok->hdl: EŞİK/PLATO (alt kol), sapma 0.16 SD, c=6.89, tekrar b1 +12 üst -2.1 (Holm p 3.7e-07), döngü 3/3
+  hba1c->likopen: EŞİK/PLATO (alt kol), sapma 0.16 SD, c=1.65, tekrar b1 +24.4 üst -1.25 (Holm p 1.6e-03), döngü 3/3
+  glukoz->kursun: EŞİK/PLATO (üst kol), sapma 0.15 SD, c=4.56, tekrar b1 +0.0596 üst -0.312 (Holm p 2.1e-02), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  egfr->bikarbonat: EŞİK/PLATO (alt kol), sapma 0.15 SD, c=78, tekrar b1 +0.0224 üst -0.0014 (Holm p 3.7e-05), döngü 5/5
+  skb->kalsiyum: EŞİK/PLATO (alt kol), sapma 0.15 SD, c=123, tekrar b1 +0.00397 üst +0.000781 (Holm p 8.9e-04), döngü 5/5
+  hsis->hb: TERS U, sapma 0.15 SD, c=2.47, tekrar b1 +0.346 üst -0.921 (Holm p 2.0e-02), döngü 2/2
+  gtok->hdl: EŞİK/PLATO (üst kol), sapma 0.15 SD, c=5.89, tekrar b1 -0.967 üst -8.73 (Holm p 2.2e-02), döngü 3/3 [YÖNTEM KAYMASI ŞÜPHESİ]
+  potasyum->klorur: EŞİK/PLATO (alt kol), sapma 0.15 SD, c=3.86, tekrar b1 +2.42 üst +0.589 (Holm p 1.4e-07), döngü 5/5
+  demir->globulin: U, sapma 0.15 SD, c=70, tekrar b1 -0.00306 üst +0.000519 (Holm p 1.2e-12), döngü 5/5
+  bmi->klorur: TERS U, sapma 0.15 SD, c=33.5, tekrar b1 +0.0445 üst -0.0356 (Holm p 2.7e-05), döngü 5/5
+  hba1c->ldh: TERS U, sapma 0.15 SD, c=1.7, tekrar b1 +0.212 üst -0.0744 (Holm p 3.7e-06), döngü 5/5
+  gtok->ggt: EŞİK/PLATO (üst kol), sapma 0.15 SD, c=5.58, tekrar b1 +0.0596 üst +0.383 (Holm p 1.0e-02), döngü 3/3
+  alt->vitd: EŞİK/PLATO (alt kol), sapma 0.15 SD, c=2.89, tekrar b1 +10.5 üst -0.152 (Holm p 1.2e-02), döngü 5/5
+  urik->alp: EŞİK/PLATO (alt kol), sapma 0.14 SD, c=5.2, tekrar b1 +0.036 üst -0.00451 (Holm p 6.2e-06), döngü 5/5
+  kursun->globulin: U, sapma 0.14 SD, c=0.47, tekrar b1 -0.0529 üst +0.0914 (Holm p 5.6e-08), döngü 5/5
+  urik->acr: U, sapma 0.14 SD, c=5.6, tekrar b1 -0.0631 üst +0.0764 (Holm p 2.9e-05), döngü 5/5
+  b12->atok: EŞİK/PLATO (üst kol), sapma 0.14 SD, c=5.82, tekrar b1 +0.00464 üst +0.205 (Holm p 2.3e-04), döngü 2/2
+  alt->bkar: TERS U, sapma 0.14 SD, c=3.22, tekrar b1 +0.231 üst -0.299 (Holm p 2.0e-07), döngü 3/3
+  kadmiyum->lenfosit: U, sapma 0.14 SD, c=-0.892, tekrar b1 -0.0446 üst +0.0481 (Holm p 2.7e-03), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  skb->tg: EŞİK/PLATO (alt kol), sapma 0.14 SD, c=137, tekrar b1 +0.00588 üst +0.00111 (Holm p 3.4e-04), döngü 5/5
+  ggt->trombosit: TERS U, sapma 0.14 SD, c=3.56, tekrar b1 +13.7 üst -9.36 (Holm p 3.3e-08), döngü 5/5
+  hsis->albumin: EŞİK/PLATO (alt kol), sapma 0.14 SD, c=2.4, tekrar b1 +0.244 üst -0.097 (Holm p 2.2e-03), döngü 2/2
+  bun->eritrosit: EŞİK/PLATO (üst kol), sapma 0.13 SD, c=2.89, tekrar b1 +0.0135 üst -0.375 (Holm p 2.5e-08), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  hdl->gtok: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=44, tekrar b1 -0.015 üst -0.000463 (Holm p 7.9e-06), döngü 3/3
+  bmi->rdw: EŞİK/PLATO (üst kol), sapma 0.13 SD, c=28.9, tekrar b1 +0.000643 üst +0.00251 (Holm p 1.4e-03), döngü 5/5
+  globulin->tkol: TERS U, sapma 0.13 SD, c=3.4, tekrar b1 +9.94 üst -11.7 (Holm p 2.7e-05), döngü 5/5
+  bun->hb: EŞİK/PLATO (üst kol), sapma 0.13 SD, c=2.89, tekrar b1 +0.00431 üst -1.18 (Holm p 3.1e-07), döngü 5/5
+  ggt->lokosit: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=3.4, tekrar b1 +0.0558 üst -0.0126 (Holm p 2.1e-03), döngü 5/5
+  crp->hb: EŞİK/PLATO (üst kol), sapma 0.13 SD, c=1.31, tekrar b1 -0.0118 üst -0.199 (Holm p 2.4e-04), döngü 4/4
+  skb->alt: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=123, tekrar b1 +0.00511 üst +0.0013 (Holm p 3.3e-04), döngü 5/5
+  kursun->albumin: TERS U, sapma 0.13 SD, c=0.531, tekrar b1 +0.0469 üst -0.0224 (Holm p 1.0e-04), döngü 5/5
+  egfr->efolat: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=63.9, tekrar b1 -4.7 üst -0.242 (Holm p 9.6e-04), döngü 5/5
+  demir->acr: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=73, tekrar b1 -0.00417 üst +0.000421 (Holm p 8.7e-04), döngü 5/5
+  ggt->atok: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=3.5, tekrar b1 +0.111 üst +0.0221 (Holm p 3.6e-02), döngü 3/3
+  ast->bmi: U, sapma 0.13 SD, c=3.14, tekrar b1 -1.57 üst +2.42 (Holm p 1.1e-05), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  klorur->acr: EŞİK/PLATO (alt kol), sapma 0.13 SD, c=101, tekrar b1 -0.0751 üst -0.0107 (Holm p 4.9e-05), döngü 5/5
+  demir->tkol: EŞİK/PLATO (alt kol), sapma 0.12 SD, c=98, tekrar b1 +0.209 üst -0.0102 (Holm p 7.6e-08), döngü 5/5
+  egfr->bmi: EŞİK/PLATO (alt kol), sapma 0.12 SD, c=78, tekrar b1 -0.0717 üst +0.0161 (Holm p 7.1e-08), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  skb->trombosit: EŞİK/PLATO (alt kol), sapma 0.12 SD, c=127, tekrar b1 +0.504 üst -0.102 (Holm p 2.2e-04), döngü 5/5
+  ast->hba1c: U, sapma 0.12 SD, c=3.22, tekrar b1 -0.0384 üst +0.0297 (Holm p 1.7e-05), döngü 5/5
+  dkb->ggt: EŞİK/PLATO (üst kol), sapma 0.12 SD, c=64, tekrar b1 -0.00219 üst +0.00887 (Holm p 9.4e-06), döngü 5/5
+  demir->eritrosit: EŞİK/PLATO (alt kol), sapma 0.12 SD, c=56, tekrar b1 +0.00288 üst +0.000365 (Holm p 4.2e-02), döngü 5/5
+  potasyum->bikarbonat: U, sapma 0.12 SD, c=4, tekrar b1 -0.804 üst +0.828 (Holm p 4.6e-08), döngü 5/5
+  ggt->notrofil: EŞİK/PLATO (alt kol), sapma 0.12 SD, c=3.09, tekrar b1 +0.0714 üst -0.00701 (Holm p 3.3e-03), döngü 5/5
+  klorur->bmi: EŞİK/PLATO (üst kol), sapma 0.12 SD, c=104, tekrar b1 -0.0367 üst +0.328 (Holm p 7.8e-03), döngü 5/5
+  tkol->glukoz: U, sapma 0.12 SD, c=228, tekrar b1 -0.000464 üst +0.000693 (Holm p 1.6e-06), döngü 4/5
+  hb->alp: EŞİK/PLATO (üst kol), sapma 0.12 SD, c=12.9, tekrar b1 -0.01 üst +0.0255 (Holm p 1.9e-02), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  mchc->demir: EŞİK/PLATO (alt kol), sapma 0.12 SD, c=33.8, tekrar b1 +10.1 üst +3.68 (Holm p 1.7e-03), döngü 4/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  notrofil->globulin: EŞİK/PLATO (üst kol), sapma 0.12 SD, c=1.39, tekrar b1 -0.0158 üst +0.17 (Holm p 9.5e-05), döngü 5/5
+  tkol->hba1c: EŞİK/PLATO (üst kol), sapma 0.12 SD, c=228, tekrar b1 -0.000202 üst +0.000522 (Holm p 1.3e-09), döngü 5/5
+  mch->hsis: EŞİK/PLATO (üst kol), sapma 0.12 SD, c=32.5, tekrar b1 -0.000832 üst +0.0604 (Holm p 2.2e-02), döngü 2/2
+  hb->acr: U, sapma 0.11 SD, c=15, tekrar b1 -0.0724 üst +0.094 (Holm p 7.6e-10), döngü 5/5
+  demir->lenfosit: EŞİK/PLATO (alt kol), sapma 0.11 SD, c=45, tekrar b1 +0.00359 üst -0.000392 (Holm p 3.5e-03), döngü 5/5
+  demir->bun: EŞİK/PLATO (alt kol), sapma 0.11 SD, c=45, tekrar b1 +0.0047 üst -0.000388 (Holm p 2.2e-06), döngü 5/5
+  rdw->trombosit: EŞİK/PLATO (üst kol), sapma 0.11 SD, c=2.67, tekrar b1 +51.1 üst +180 (Holm p 9.4e-03), döngü 5/5
+  hdl->mchc: EŞİK/PLATO (alt kol), sapma 0.11 SD, c=39, tekrar b1 -0.0152 üst +0.000576 (Holm p 7.6e-04), döngü 5/5
+  vitd->bun: EŞİK/PLATO (alt kol), sapma 0.11 SD, c=60.2, tekrar b1 +0.00314 üst +0.000167 (Holm p 5.0e-08), döngü 5/5
+  alt->hdl: TERS U, sapma 0.11 SD, c=2.64, tekrar b1 +9.6 üst -1.14 (Holm p 7.5e-08), döngü 5/5
+  bmi->mchc: EŞİK/PLATO (üst kol), sapma 0.11 SD, c=32.8, tekrar b1 +0.0015 üst -0.0179 (Holm p 1.2e-03), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  mcv->hsis: EŞİK/PLATO (üst kol), sapma 0.11 SD, c=96.3, tekrar b1 +0.000681 üst +0.0274 (Holm p 2.9e-02), döngü 2/2
+  tg->globulin: EŞİK/PLATO (alt kol), sapma 0.11 SD, c=4.81, tekrar b1 +0.0737 üst -0.000941 (Holm p 8.5e-03), döngü 5/5
+  egfr->hdl: EŞİK/PLATO (alt kol), sapma 0.11 SD, c=89.4, tekrar b1 +0.0763 üst -0.0265 (Holm p 7.2e-03), döngü 5/5
+  albumin->acr: U, sapma 0.11 SD, c=4.1, tekrar b1 -0.264 üst +0.191 (Holm p 3.0e-04), döngü 5/5
+  bun->rdw: U, sapma 0.11 SD, c=2.89, tekrar b1 -0.0166 üst +0.0291 (Holm p 3.7e-05), döngü 5/5
+  eritrosit->alt: EŞİK/PLATO (üst kol), sapma 0.11 SD, c=4.43, tekrar b1 +0.0273 üst +0.168 (Holm p 5.0e-03), döngü 5/5
+  trombosit->hb: EŞİK/PLATO (üst kol), sapma 0.11 SD, c=265, tekrar b1 +0.000655 üst -0.00379 (Holm p 2.0e-09), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  ast->acr: U, sapma 0.11 SD, c=3.18, tekrar b1 -0.12 üst +0.313 (Holm p 8.8e-04), döngü 5/5
+  sodyum->ggt: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=137, tekrar b1 -0.0589 üst -0.0136 (Holm p 1.1e-02), döngü 5/5
+  kursun->tkol: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=0.916, tekrar b1 +8.44 üst -1.86 (Holm p 2.0e-02), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  hb->globulin: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=12.6, tekrar b1 -0.0695 üst +0.00132 (Holm p 1.1e-05), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  alp->albumin: EŞİK/PLATO (üst kol), sapma 0.10 SD, c=4.39, tekrar b1 +0.0146 üst -0.184 (Holm p 5.0e-05), döngü 5/5
+  bmi->hb: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=30.1, tekrar b1 +0.0209 üst -0.00407 (Holm p 1.5e-03), döngü 5/5
+  glukoz->albumin: TERS U, sapma 0.10 SD, c=4.47, tekrar b1 +0.158 üst -0.105 (Holm p 1.9e-03), döngü 5/5
+  alt->bun: TERS U, sapma 0.10 SD, c=3.22, tekrar b1 +0.0881 üst -0.0419 (Holm p 4.4e-10), döngü 5/5
+  demir->tg: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=45, tekrar b1 +0.00382 üst -0.00018 (Holm p 2.9e-02), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  mcv->albumin: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=89.6, tekrar b1 +0.00773 üst -0.00377 (Holm p 9.3e-07), döngü 5/5
+  crp->hba1c: EŞİK/PLATO (üst kol), sapma 0.10 SD, c=-0.105, tekrar b1 -0.00336 üst +0.0151 (Holm p 1.8e-03), döngü 4/4 [YÖNTEM KAYMASI ŞÜPHESİ]
+  alt->bikarbonat: EŞİK/PLATO (alt kol), sapma 0.10 SD, c=2.94, tekrar b1 +0.664 üst -0.224 (Holm p 8.0e-04), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  ast->globulin: EŞİK/PLATO (üst kol), sapma 0.10 SD, c=3.43, tekrar b1 +0.0316 üst +0.341 (Holm p 8.5e-06), döngü 5/5
+  globulin->acr: EŞİK/PLATO (üst kol), sapma 0.10 SD, c=2.8, tekrar b1 +0.0732 üst +0.41 (Holm p 3.9e-04), döngü 5/5
+  skb->eritrosit: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=127, tekrar b1 +0.00358 üst +0.000282 (Holm p 8.1e-03), döngü 5/5
+  urik->eritrosit: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=6.5, tekrar b1 +0.0564 üst -0.0273 (Holm p 1.5e-08), döngü 5/5
+  glukoz->monosit: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=4.56, tekrar b1 -0.242 üst -0.0253 (Holm p 7.5e-03), döngü 5/5
+  kalsiyum->rdw: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=9.4, tekrar b1 -0.0341 üst -0.00223 (Holm p 7.0e-03), döngü 5/5
+  rdw->efolat: U, sapma 0.09 SD, c=2.62, tekrar b1 -152 üst +304 (Holm p 2.2e-05), döngü 5/5
+  demir->alp: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=98, tekrar b1 -0.0014 üst +0.000185 (Holm p 3.7e-06), döngü 5/5
+  trombosit->eritrosit: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=246, tekrar b1 +0.000739 üst -0.000209 (Holm p 4.1e-04), döngü 5/5
+  tg->mchc: EŞİK/PLATO (üst kol), sapma 0.09 SD, c=5.44, tekrar b1 +0.109 üst +0.386 (Holm p 2.2e-03), döngü 5/5
+  tg->sodyum: EŞİK/PLATO (üst kol), sapma 0.09 SD, c=5.61, tekrar b1 -0.0831 üst -1.08 (Holm p 2.1e-02), döngü 4/5
+  tg->trombosit: EŞİK/PLATO (alt kol), sapma 0.09 SD, c=4.81, tekrar b1 +21.1 üst +4.43 (Holm p 6.5e-04), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  potasyum->egfr: EŞİK/PLATO (üst kol), sapma 0.08 SD, c=4.4, tekrar b1 -1.08 üst -12.7 (Holm p 4.0e-06), döngü 5/5
+  tkol->rdw: EŞİK/PLATO (alt kol), sapma 0.08 SD, c=155, tekrar b1 -0.000615 üst -5.6e-05 (Holm p 1.5e-02), döngü 5/5
+  mch->albumin: EŞİK/PLATO (alt kol), sapma 0.08 SD, c=31.1, tekrar b1 +0.0191 üst -0.0069 (Holm p 4.3e-04), döngü 5/5
+  glukoz->egfr: EŞİK/PLATO (alt kol), sapma 0.08 SD, c=4.37, tekrar b1 +25.7 üst +1.73 (Holm p 8.1e-03), döngü 5/5
+  ggt->hdl: U, sapma 0.08 SD, c=3, tekrar b1 -1.58 üst +1.66 (Holm p 2.2e-03), döngü 5/5
+  bmi->egfr: EŞİK/PLATO (alt kol), sapma 0.08 SD, c=24.3, tekrar b1 -0.51 üst +0.0361 (Holm p 2.8e-04), döngü 4/5
+  hb->urik: EŞİK/PLATO (üst kol), sapma 0.07 SD, c=13.4, tekrar b1 +0.0429 üst +0.14 (Holm p 8.2e-03), döngü 5/5
+  mcv->lenfosit: EŞİK/PLATO (üst kol), sapma 0.07 SD, c=94.5, tekrar b1 -0.000227 üst -0.015 (Holm p 1.2e-03), döngü 5/5
+  bun->albumin: EŞİK/PLATO (alt kol), sapma 0.07 SD, c=2.48, tekrar b1 +0.101 üst +0.012 (Holm p 1.3e-02), döngü 5/5 [YÖNTEM KAYMASI ŞÜPHESİ]
+  urik->glukoz: EŞİK/PLATO (alt kol), sapma 0.07 SD, c=5.7, tekrar b1 -0.0184 üst +0.00104 (Holm p 4.9e-03), döngü 5/5
+  albumin->egfr: TERS U, sapma 0.07 SD, c=4.1, tekrar b1 +3.37 üst -3.44 (Holm p 1.5e-03), döngü 5/5
+  notrofil->mchc: EŞİK/PLATO (üst kol), sapma 0.07 SD, c=1.69, tekrar b1 +0.00969 üst -0.329 (Holm p 4.1e-02), döngü 5/5
+  lenfosit->hb: EŞİK/PLATO (alt kol), sapma 0.06 SD, c=0.742, tekrar b1 +0.472 üst +0.095 (Holm p 1.7e-02), döngü 5/5

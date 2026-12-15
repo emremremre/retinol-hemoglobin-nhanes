@@ -1,0 +1,68 @@
+Takviye eşleştirme: DSPI/DSII (NHANES takviye veritabanı). A içeren = içerik adında VITAMIN A / CAROT / RETIN.
+  veritabanı ürünü 20235, A/karotenoid içeren 5091
+
+=== K 2003-2006: M1 örneklemi n=7783
+  DSD010 dağılımı (ham, bu örneklemde): 7783 satır
+  tak_any: eksik 6, kullanan 3913, kullanmayan 3864, ağırlıklı kullanım payı %54.1
+  kullananlarda ürün kaydı olmayan 0, en az bir ürünü veritabanında eşleşmeyen 124
+  tak_A: eksik 97, A içeren kullanan 2713, ağırlıklı pay %39.2
+  alt grup erkek  n= 3997  PSU=60 tabaka=30  retinol P5/P25/P50=[38.8, 51.4, 60.6]
+  alt grup kadın  n= 3786  PSU=60 tabaka=30  retinol P5/P25/P50=[33.2, 44.6, 54.1]
+  alt grup 20-49  n= 3972  PSU=60 tabaka=30  retinol P5/P25/P50=[33.9, 45.2, 54.0]
+  alt grup 50+    n= 3811  PSU=60 tabaka=30  retinol P5/P25/P50=[38.1, 51.6, 61.9]
+  takviye kullanmayan n=3864 PSU=60 tabaka=30
+
+=== T 2017-2018: M1 örneklemi n=4156
+  DSD010 dağılımı (ham, bu örneklemde): 4156 satır
+  tak_any: eksik 1, kullanan 2354, kullanmayan 1801, ağırlıklı kullanım payı %58.3
+  kullananlarda ürün kaydı olmayan 0, en az bir ürünü veritabanında eşleşmeyen 96
+  tak_A: eksik 67, A içeren kullanan 1181, ağırlıklı pay %30.9
+  alt grup erkek  n= 2029  PSU=30 tabaka=15  retinol P5/P25/P50=[34.5, 45.6, 54.6]
+  alt grup kadın  n= 2127  PSU=30 tabaka=15  retinol P5/P25/P50=[30.5, 39.6, 47.8]
+  alt grup 20-49  n= 1861  PSU=30 tabaka=15  retinol P5/P25/P50=[30.5, 39.4, 47.2]
+  alt grup 50+    n= 2295  PSU=30 tabaka=15  retinol P5/P25/P50=[33.5, 45.0, 54.3]
+  takviye kullanmayan n=1801 PSU=30 tabaka=15
+
+=== B 1999-2002: M1 örneklemi n=7109
+  DSD010 dağılımı (ham, bu örneklemde): 7109 satır
+  tak_any: eksik 6, kullanan 3471, kullanmayan 3632, ağırlıklı kullanım payı %52.7
+  kullananlarda ürün kaydı olmayan 0, en az bir ürünü veritabanında eşleşmeyen 139
+  tak_A: eksik 96, A içeren kullanan 2372, ağırlıklı pay %37.9
+  alt grup erkek  n= 3605  PSU=57 tabaka=28  retinol P5/P25/P50=[39.2, 51.3, 61.4]
+  alt grup kadın  n= 3504  PSU=57 tabaka=28  retinol P5/P25/P50=[32.6, 43.8, 54.4]
+  alt grup 20-49  n= 3723  PSU=57 tabaka=28  retinol P5/P25/P50=[33.5, 44.9, 54.6]
+  alt grup 50+    n= 3386  PSU=57 tabaka=28  retinol P5/P25/P50=[38.0, 51.4, 62.4]
+  takviye kullanmayan n=3632 PSU=57 tabaka=28
+
+=== NHANES III (1988-1994), yetişkin, laboratuvar dosyası
+  satır 29314
+  yas      ölçülen 29314
+  retinol  ölçülen 23274
+  hb       ölçülen 26372
+  crp      ölçülen 22467
+  scr      ölçülen 18722
+  pir      ölçülen 26585
+  bmi      ölçülen 27830
+  kot      ölçülen 22377
+  w_mec    ölçülen 29314
+  tak_any  ölçülen 18151
+  20+ yaş, gebe değil: 16742
+  MEC ağırlığı > 0: 16285
+  retinol ve Hb ölçülmüş: 15197
+  temel karıştırıcılar tam (M0): 13487
+  retinol > 0: 13487
+  CRP ölçülmüş (M1): 13478
+  PSU=98 tabaka=49 -> df=49; faz 1/2: 6300/7178
+  retinol P1/5/25/50/75/95/99 = [27.0, 34.0, 46.0, 56.0, 66.0, 87.0, 106.0]
+  hb      P1/5/25/50/75/95/99 = [10.0, 11.6, 13.0, 14.0, 15.0, 16.3, 17.2]
+  CRP (mg/L): tespit sınırı altı (2.1 kodu) %65.7; 2.2-9.9 %24.7; >=10 %9.5; >5 %21.4
+  CRP en sık değerler (mg/L): {2.1: 8861, 4.0: 445, 3.0: 400, 3.3000000000000003: 320, 4.4: 298}
+  takviye (HAX1A): eksik 7, kullanan 5103, kullanmayan 8368
+  ırk (sekil kodu): {1: 3534, 3: 5753, 4: 3646, 5: 545}; kadın 6988; 20-49 7709
+  retinol < 20 µg/dL (eksiklik eşiği): 37
+  wbc    M1 örnekleminde ölçülen 13477  P1/5/50/95/99 = [3.45, 4.25, 6.85, 11.1, 13.8]
+  alb    M1 örnekleminde ölçülen 13478  P1/5/50/95/99 = [3.3, 3.6, 4.1, 4.8, 5.0]
+  ggt    M1 örnekleminde ölçülen 10677  P1/5/50/95/99 = [8.0, 10.0, 22.0, 91.0, 228.24]
+  alkol  M1 örnekleminde ölçülen 13039  P1/5/50/95/99 = [0.0, 0.0, 0.0, 56.0, 132.0]
+  M2-III örneklemi (wbc, albümin, GGT, alkol tam; GGT>0): 10336
+  CRP tespit altı örneklem (S1-III): 8861

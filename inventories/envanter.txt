@@ -1,0 +1,105 @@
+
+=== kesif_CD (C+D): toplam 20470, 20+/gebe değil/ağırlık>0/karıştırıcı tam 7835
+  vic       n= 7791  min=0.01 max=4.83 <=0:  0  P1/5/25/50/75/95/99=0.07/0.16/0.59/0.96/1.24/1.79/2.42  çarpıklık ham=+0.86 log=-1.49  farklı değer=291
+  vitd      n= 7831  min=9.1 max=198 <=0:  0  P1/5/25/50/75/95/99=18.9/27.8/45.9/60.6/75.3/99.8/127  çarpıklık ham=+0.71 log=-0.63  farklı değer=112
+  fol       n= 7800  min=1.6 max=1561 <=0:  0  P1/5/25/50/75/95/99=8.2/12/19/26.5/37.1/65/106  çarpıklık ham=+21.50 log=+0.41  farklı değer=471
+  b12       n= 7746  min=34 max=7.02e+04 <=0:  0  P1/5/25/50/75/95/99=154/227/351/461/613/979/1.65e+03  çarpıklık ham=+49.15 log=+0.57  farklı değer=1142
+  bkar      n= 7449  min=0.64 max=411.5 <=0:  0  P1/5/25/50/75/95/99=1.83/3.47/7.2/12.3/22.7/56.3/112  çarpıklık ham=+5.38 log=+0.22  farklı değer=3329
+  retinol   n= 7795  min=0.21 max=185 <=0:  0  P1/5/25/50/75/95/99=28.6/36.5/49.2/59/70.3/89.9/110  çarpıklık ham=+0.81 log=-0.65  farklı değer=3318
+  atoc      n= 7795  min=7 max=7939 <=0:  0  P1/5/25/50/75/95/99=569/710/940/1.18e+03/1.53e+03/2.5e+03/3.63e+03  çarpıklık ham=+2.31 log=+0.23  farklı değer=1887
+  ferritin  n= 1909  min=2 max=2460 <=0:  0  P1/5/25/50/75/95/99=4/7/25/43/74/166/270  çarpıklık ham=+13.68 log=-0.36  farklı değer=224
+  ua        n= 7833  min=0.5 max=17.6 <=0:  0  P1/5/25/50/75/95/99=2.8/3.4/4.4/5.3/6.3/7.8/8.9  çarpıklık ham=+0.46 log=-0.33  farklı değer=101
+  crp       n= 7834  min=0.1 max=254 <=0:  0  P1/5/25/50/75/95/99=0.1/0.2/0.7/1.9/4.4/15.3/33.8  çarpıklık ham=+10.17 log=+0.05  farklı değer=378
+  alt       n= 7772  min=5 max=1997 <=0:  0  P1/5/25/50/75/95/99=10/13/17/22/29/52/97  çarpıklık ham=+34.24 log=+1.01  farklı değer=142
+  hba1c     n= 7817  min=3.8 max=18 <=0:  0  P1/5/25/50/75/95/99=4.5/4.8/5.1/5.3/5.6/6.7/9.5  çarpıklık ham=+4.53 log=+2.88  farklı değer=101
+  egfr      n= 7835  min=2.654 max=145.2 <=0:  0  P1/5/25/50/75/95/99=37.4/58.6/82.4/97.3/110/125/130  çarpıklık ham=-0.64 log=-2.40  farklı değer=1989
+  hb        n= 7824  min=5.8 max=19 <=0:  0  P1/5/25/50/75/95/99=10.8/12.2/13.6/14.6/15.6/16.8/17.6  çarpıklık ham=-0.32 log=-0.84  farklı değer=107
+  Çift n (biyobelirteç ve sonuç ölçülmüş, karıştırıcılar tam; 20-49 kadın ferritin için):
+    vic       ua=7789 crp=7790 alt=7728 hba1c=7773 egfr=7791 hb=7780
+    vitd      ua=7829 crp=7830 alt=7769 hba1c=7813 egfr=7831 hb=7820
+    fol       ua=7798 crp=7799 alt=7737 hba1c=7782 egfr=7800 hb=7789
+    b12       ua=7744 crp=7745 alt=7683 hba1c=7728 egfr=7746 hb=7735
+    bkar      ua=7447 crp=7448 alt=7400 hba1c=7432 egfr=7449 hb=7440
+    retinol   ua=7793 crp=7794 alt=7732 hba1c=7777 egfr=7795 hb=7784
+    atoc      ua=7793 crp=7794 alt=7732 hba1c=7777 egfr=7795 hb=7784
+    ferritin  ua=1909 crp=1909 alt=1899 hba1c=1904 egfr=1909 hb=1907
+  PSU sayısı=60, tabaka=30
+  kot: eksik (temelden önce, 20+) 1060
+  pir: eksik (temelden önce, 20+) 570
+
+=== tekrar_IJ (I+J): toplam 19225, 20+/gebe değil/ağırlık>0/karıştırıcı tam 8709
+  vic       n= 4140  min=0.0212 max=6.32 <=0:  0  P1/5/25/50/75/95/99=0.086/0.167/0.529/0.914/1.2/1.72/2.31  çarpıklık ham=+0.91 log=-1.13  farklı değer=1024
+  vitd      n= 8708  min=7.04 max=422 <=0:  0  P1/5/25/50/75/95/99=20.1/30.3/52/69.5/88.7/127/165  çarpıklık ham=+1.05 log=-0.53  farklı değer=977
+  fol       n= 7077  min=3.27 max=1390 <=0:  0  P1/5/25/50/75/95/99=9.9/14.5/24.8/36.3/53.2/90.4/133  çarpıklık ham=+18.13 log=+0.16  farklı değer=987
+  b12       YOK
+  bkar      n= 3704  min=1.095 max=438.1 <=0:  0  P1/5/25/50/75/95/99=2.05/3.7/7.8/13.8/24.6/63.4/115  çarpıklık ham=+5.37 log=+0.22  farklı değer=2516
+  retinol   n= 4170  min=3.5 max=211 <=0:  0  P1/5/25/50/75/95/99=24.6/32.9/43.5/52.5/62.7/81.5/101  çarpıklık ham=+1.10 log=-0.33  farklı değer=709
+  atoc      n= 4091  min=325 max=5120 <=0:  0  P1/5/25/50/75/95/99=629/749/972/1.16e+03/1.42e+03/1.98e+03/2.88e+03  çarpıklık ham=+2.45 log=+0.56  farklı değer=586
+  ferritin  n= 5367  min=1.04 max=5190 <=0:  0  P1/5/25/50/75/95/99=5.78/12/41/85.7/166/390/676  çarpıklık ham=+7.26 log=-0.34  farklı değer=1535
+  ua        n= 8704  min=0.8 max=18 <=0:  0  P1/5/25/50/75/95/99=2.7/3.3/4.4/5.3/6.3/7.8/9.1  çarpıklık ham=+0.51 log=-0.40  farklı değer=106
+  crp       n= 8678  min=0.08 max=188.5 <=0:  0  P1/5/25/50/75/95/99=0.08/0.3/0.8/1.8/4.3/12.6/32.1  çarpıklık ham=+8.36 log=-0.06  farklı değer=1262
+  alt       n= 8707  min=3 max=319 <=0:  0  P1/5/25/50/75/95/99=8/10/15/20/28/52/99.7  çarpıklık ham=+4.12 log=+0.72  farklı değer=150
+  hba1c     n= 8701  min=3.8 max=17 <=0:  0  P1/5/25/50/75/95/99=4.6/4.9/5.2/5.5/5.8/7.3/10.2  çarpıklık ham=+3.80 log=+2.50  farklı değer=107
+  egfr      n= 8709  min=3.383 max=163.6 <=0:  0  P1/5/25/50/75/95/99=39.4/58.7/83.6/98.7/112/126/132  çarpıklık ham=-0.64 log=-2.45  farklı değer=5129
+  hb        n= 8685  min=6.2 max=19.9 <=0:  0  P1/5/25/50/75/95/99=10.2/11.9/13.3/14.2/15.2/16.4/17.4  çarpıklık ham=-0.41 log=-1.05  farklı değer=121
+  Çift n (biyobelirteç ve sonuç ölçülmüş, karıştırıcılar tam; 20-49 kadın ferritin için):
+    vic       ua=4138 crp=4128 alt=4139 hba1c=4136 egfr=4140 hb=4138
+    vitd      ua=8703 crp=8677 alt=8706 hba1c=8700 egfr=8708 hb=8684
+    fol       ua=7072 crp=7050 alt=7075 hba1c=7070 egfr=7077 hb=7054
+    bkar      ua=3703 crp=3694 alt=3703 hba1c=3700 egfr=3704 hb=3703
+    retinol   ua=4168 crp=4158 alt=4169 hba1c=4166 egfr=4170 hb=4168
+    atoc      ua=4089 crp=4080 alt=4090 hba1c=4087 egfr=4091 hb=4090
+    ferritin  ua=2190 crp=2185 alt=2192 hba1c=2189 egfr=2192 hb=2187
+  PSU sayısı=60, tabaka=30
+  J serum folat: ölçülen 2566, WTFOL2YR>0 2566, ölçülüp ağırlığı 0/eksik 0
+  kot: eksik (temelden önce, 20+) 1164
+  pir: eksik (temelden önce, 20+) 1428
+
+=== tekrar_J (J): toplam 9254, 20+/gebe değil/ağırlık>0/karıştırıcı tam 4177
+  vic       n= 4140  min=0.0212 max=6.32 <=0:  0  P1/5/25/50/75/95/99=0.086/0.167/0.529/0.914/1.2/1.72/2.31  çarpıklık ham=+0.91 log=-1.13  farklı değer=1024
+  vitd      n= 4176  min=9.96 max=422 <=0:  0  P1/5/25/50/75/95/99=19.9/30.5/53/70.2/90.4/128/165  çarpıklık ham=+1.15 log=-0.53  farklı değer=920
+  fol       n= 2566  min=3.27 max=573 <=0:  0  P1/5/25/50/75/95/99=9.91/14.1/23.6/34.2/50.1/85.6/123  çarpıklık ham=+3.73 log=-0.02  farklı değer=772
+  b12       YOK
+  bkar      n= 3704  min=1.095 max=438.1 <=0:  0  P1/5/25/50/75/95/99=2.05/3.7/7.8/13.8/24.6/63.4/115  çarpıklık ham=+5.37 log=+0.22  farklı değer=2516
+  retinol   n= 4170  min=3.5 max=211 <=0:  0  P1/5/25/50/75/95/99=24.6/32.9/43.5/52.5/62.7/81.5/101  çarpıklık ham=+1.10 log=-0.33  farklı değer=709
+  atoc      n= 4091  min=325 max=5120 <=0:  0  P1/5/25/50/75/95/99=629/749/972/1.16e+03/1.42e+03/1.98e+03/2.88e+03  çarpıklık ham=+2.45 log=+0.56  farklı değer=586
+  ferritin  n= 4156  min=1.04 max=5190 <=0:  0  P1/5/25/50/75/95/99=6.68/15.1/51.8/106/192/417/742  çarpıklık ham=+6.96 log=-0.44  farklı değer=1386
+  ua        n= 4175  min=0.8 max=15.1 <=0:  0  P1/5/25/50/75/95/99=2.6/3.3/4.4/5.3/6.3/7.9/9.2  çarpıklık ham=+0.46 log=-0.50  farklı değer=99
+  crp       n= 4165  min=0.11 max=182.8 <=0:  0  P1/5/25/50/75/95/99=0.27/0.38/0.85/1.83/4.24/11.7/34.2  çarpıklık ham=+8.88 log=+0.36  farklı değer=1080
+  alt       n= 4176  min=3 max=213 <=0:  0  P1/5/25/50/75/95/99=7/9/14/18/27/52/107  çarpıklık ham=+3.55 log=+0.73  farklı değer=121
+  hba1c     n= 4173  min=4.1 max=16.2 <=0:  0  P1/5/25/50/75/95/99=4.6/4.9/5.2/5.5/5.8/7.3/10  çarpıklık ham=+3.49 log=+2.36  farklı değer=89
+  egfr      n= 4177  min=3.383 max=163.6 <=0:  0  P1/5/25/50/75/95/99=39.9/57.9/82.8/97.9/111/126/130  çarpıklık ham=-0.61 log=-2.43  farklı değer=3131
+  hb        n= 4175  min=6.4 max=19.9 <=0:  0  P1/5/25/50/75/95/99=10.1/11.9/13.3/14.3/15.2/16.4/17.4  çarpıklık ham=-0.41 log=-1.01  farklı değer=112
+  Çift n (biyobelirteç ve sonuç ölçülmüş, karıştırıcılar tam; 20-49 kadın ferritin için):
+    vic       ua=4138 crp=4128 alt=4139 hba1c=4136 egfr=4140 hb=4138
+    vitd      ua=4174 crp=4164 alt=4175 hba1c=4172 egfr=4176 hb=4174
+    fol       ua=2564 crp=2558 alt=2565 hba1c=2563 egfr=2566 hb=2565
+    bkar      ua=3703 crp=3694 alt=3703 hba1c=3700 egfr=3704 hb=3703
+    retinol   ua=4168 crp=4158 alt=4169 hba1c=4166 egfr=4170 hb=4168
+    atoc      ua=4089 crp=4080 alt=4090 hba1c=4087 egfr=4091 hb=4090
+    ferritin  ua=979 crp=977 alt=981 hba1c=979 egfr=981 hb=981
+  PSU sayısı=30, tabaka=15
+  J serum folat: ölçülen 2566, WTFOL2YR>0 2566, ölçülüp ağırlığı 0/eksik 0
+  kot: eksik (temelden önce, 20+) 611
+  pir: eksik (temelden önce, 20+) 791
+
+=== tekrar_GH (G+H): toplam 19931, 20+/gebe değil/ağırlık>0/karıştırıcı tam 9186
+  vic       YOK
+  vitd      YOK
+  fol       YOK
+  b12       n= 9160  min=18 max=1.57e+04 <=0:  0  P1/5/25/50/75/95/99=180/253/381/512/701/1.19e+03/2.67e+03  çarpıklık ham=+10.83 log=+0.82  farklı değer=1148
+  bkar      YOK
+  retinol   YOK
+  atoc      YOK
+  ferritin  YOK
+  ua        n= 9182  min=0.7 max=13.3 <=0:  0  P1/5/25/50/75/95/99=2.7/3.3/4.4/5.3/6.3/7.8/9.2  çarpıklık ham=+0.47 log=-0.41  farklı değer=103
+  crp       YOK
+  alt       n= 9181  min=5 max=1363 <=0:  0  P1/5/25/50/75/95/99=10/12/16/21/28/52/105  çarpıklık ham=+21.93 log=+1.14  farklı değer=155
+  hba1c     n= 9173  min=3.5 max=17.8 <=0:  0  P1/5/25/50/75/95/99=4.5/4.8/5.2/5.4/5.8/7.2/10.1  çarpıklık ham=+3.89 log=+2.55  farklı değer=107
+  egfr      n= 9186  min=2.015 max=144.4 <=0:  0  P1/5/25/50/75/95/99=35.3/57.2/82.6/97.8/111/125/131  çarpıklık ham=-0.70 log=-2.79  farklı değer=5238
+  hb        n= 9178  min=6.1 max=19.6 <=0:  0  P1/5/25/50/75/95/99=10.3/11.8/13.3/14.2/15.1/16.4/17.3  çarpıklık ham=-0.33 log=-0.84  farklı değer=117
+  Çift n (biyobelirteç ve sonuç ölçülmüş, karıştırıcılar tam; 20-49 kadın ferritin için):
+    b12       ua=9156 crp=0 alt=9156 hba1c=9147 egfr=9160 hb=9152
+  PSU sayısı=61, tabaka=29
+  kot: eksik (temelden önce, 20+) 1053
+  pir: eksik (temelden önce, 20+) 950
